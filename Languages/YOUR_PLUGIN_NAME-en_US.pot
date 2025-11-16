@@ -1,0 +1,356 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: parsframework\n"
+"POT-Creation-Date: 2025-09-08 20:35+0430\n"
+"PO-Revision-Date: 2025-08-31 08:36+0430\n"
+"Last-Translator: \n"
+"Language-Team: parsframework\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.1\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: Controllers/Home/Home.php:50 Controllers/Home/Home.php:51
+#: PUBLISHEDDD/parsframework/Controllers/Home/Home.php:50
+#: PUBLISHEDDD/parsframework/Controllers/Home/Home.php:51
+msgid "Pars Framework"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:342
+#: GATEWAY.php:382
+msgid "Cash on delivery"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:344
+msgid "Have your customers pay with cash (or by other means) upon delivery."
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:373
+msgid "Enable/Disable"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:375
+msgid "Enable cash on delivery"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:379
+msgid "Title"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:381
+msgid "Payment method title that the customer will see during checkout."
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:386
+msgid "Description"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:388
+msgid "Payment method description that the customer will see during checkout."
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:389
+msgid "Pay with cash upon delivery."
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:392
+msgid "Instructions"
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:394
+msgid "Instructions that will be added to the thank you page and emails."
+msgstr ""
+
+#: Includes/ALLLLLLLLLLLLLL/CryptoCurrency/WC PAY GATEWAY.php:433
+msgid "Awaiting cash payment"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:52
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:49
+msgid "Choose Color"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:59
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:56
+msgid "Light Blue"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:60
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:57
+msgid "Blue"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:61
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:58
+msgid "Light Green"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:62
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:59
+msgid "Green"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:63
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:60
+msgid "Light Red"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:64
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:61
+msgid "Red"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:65
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:62
+msgid "Light Yellow"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:66
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:63
+msgid "Yellow"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:67
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:64
+msgid "Light Gray"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:68
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:65
+msgid "Gray"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:69
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:66
+msgid "Orange"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:70
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:67
+msgid "Brown"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:71
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:68
+msgid "Purpple"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:72
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:69
+msgid "Black"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:73
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:70
+msgid "White"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:133
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:130
+msgid "Choose Size"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:190
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:187
+msgid "Choose Align"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:204
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:201
+msgid "Right Align"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:206
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:203
+msgid "Center Align"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:208
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:205
+msgid "Left Align"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:236
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:233
+msgid "Choose Font"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:281 Includes/Emmet/Emmet.php:337
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:278
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:334
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:953
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:968
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1047
+msgid "Upload"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:593 Includes/Emmet/Emmet.php:594
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:590
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:591
+msgid "Search"
+msgstr ""
+
+#: Includes/Emmet/Emmet.php:595
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:592
+msgid "Search Text"
+msgstr ""
+
+#: Includes/Wc/Override.php:246
+#: PUBLISHEDDD/parsframework/Includes/Wc/Override.php:246
+#, php-format
+msgid "%1$s"
+msgstr ""
+
+#: Includes/Wp/MetaBox.php:78
+msgid "توضیحات کوتاه"
+msgstr ""
+
+#: Languages/sample.php:2 PUBLISHEDDD/parsframework/Languages/sample.php:2
+msgid "tttttt"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1103
+msgid "Choose or Upload Media"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1107
+msgid "Choose This Media"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1148
+msgid "Delete"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1150
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:234 Views/Home/Home.php:236
+msgid "Are You Sure You Want to Delete This Item?"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1151
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:235
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:299 Views/Home/Home.php:237
+#: Views/Home/Home.php:301
+msgid "Yes"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1152
+msgid "No"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1241
+msgid "Allowed File Types"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1246
+msgid "Upload Error: is_uploaded_file() Fail"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Includes/Emmet/Emmet.php:1256
+msgid "Upload Error: move_uploaded_file() Fail"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:72 Views/Home/Home.php:74
+msgid "Modules"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:78 Views/Home/Home.php:80
+msgid "Neme"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:79 Views/Home/Home.php:81
+msgid "Cat"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:80 Views/Home/Home.php:82
+msgid "Status"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:81 Views/Home/Home.php:83
+msgid "Manegment"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:97 Views/Home/Home.php:99
+msgid "Active"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:97 Views/Home/Home.php:99
+msgid "Unactive"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:114 Views/Home/Home.php:116
+msgid "Guide: Modules Are Displayed in This Section"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:134 Views/Home/Home.php:136
+msgid "Add Module"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:138 Views/Home/Home.php:140
+msgid "Choose File"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:142 Views/Home/Home.php:144
+msgid "Guide: You Can Add a New Module in This Section"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:146 Views/Home/Home.php:148
+msgid "Save"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:180
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:221
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:285 Views/Home/Home.php:182
+#: Views/Home/Home.php:223 Views/Home/Home.php:287
+msgid "Required Fields Must Be Filled Out"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:192 Views/Home/Home.php:194
+msgid "Successfully Added"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:194 Views/Home/Home.php:196
+msgid "Failed to Add"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:231 Views/Home/Home.php:233
+msgid "Delete Confirm"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:238 Views/Home/Home.php:240
+msgid "Guide: Confirm Final Action to Delete"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:253 Views/Home/Home.php:255
+msgid "Successfully Deleted"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:255 Views/Home/Home.php:257
+msgid "Failed to Delete"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:295 Views/Home/Home.php:297
+msgid "Active/Deactive Confirm"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:298 Views/Home/Home.php:300
+msgid "Are You Sure You Want to Change the Status?"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:302 Views/Home/Home.php:304
+msgid "Guide: Confirm Final Action to Enable or Disable"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:315 Views/Home/Home.php:317
+msgid "Status Successfully Updated"
+msgstr ""
+
+#: PUBLISHEDDD/parsframework/Views/Home/Home.php:317 Views/Home/Home.php:319
+msgid "Failed to Update Status"
+msgstr ""
